@@ -2,28 +2,46 @@
 
 [English](README.md)
 
-我做多智能体开发工具，也写模拟器，观察并发、故障和恢复怎样改变程序的执行结果。
+我做了一个可以开车逛的作品集，也做了一款从猫的视角探索街区的游戏。我的工程项目关注并发任务的故障恢复，以及如何核验智能体的工作结果。
 
-## 三个可以动手试的实验
+## 精选项目
 
-| 项目 | 可以试什么 |
+下载相应仓库后，在支持 WebGL 2 的浏览器中打开前两个项目的本地页面。第三个项目需要 Git 和 Node.js 24 或更高版本。
+
+| 项目 | 动手试试 |
 | --- | --- |
-| [TxnForge](https://github.com/dassin-alan/txnforge) | 让两个事务从同一份快照开始，切换隔离级别，比较哪些写入能提交。 |
-| [RunForge](https://github.com/dassin-alan/runforge) | 让工作流中的一步失败，再推进虚拟时钟，观察重试和资源锁如何相互影响。 |
-| [Local Agent Orchestrator](https://github.com/dassin-alan/local-agent-orchestrator) | 让模拟智能体在独立的 Git 工作树里修改代码，跟踪自动验证和独立只读审查的过程。 |
+| [Dass Portfolio](https://github.com/dassin-alan/dass-portfolio) | 在本地打开 `site/world.html`，开车探访六座建筑。也可以打开 `site/index.html`，直接阅读七个项目的故事。 |
+| [Wutongli](https://github.com/dassin-alan/wutongli) | 打开 `index.html`，让橘猫从红凳跳上雨棚，沿屋顶走到广场。 |
+| [Local Agent Orchestrator](https://github.com/dassin-alan/local-agent-orchestrator) | 依次运行 `npm ci` 和 `npm test`，跟踪模拟智能体在独立 Git 工作树中的修改、自动检查和只读审查。 |
 
-## Agent Skills
+## 软件工程
 
-| 方向 | 可以从这里开始 |
-| --- | --- |
-| 工程交付 | 用 [Project Workflow Skills](https://github.com/dassin-alan/project-workflow-skills) 接手项目、整理验收证据，再用 Python 工具核对 Git 恢复副本和审核清单。 |
-| 技能安装 | [AAB Agent Skill Pack](https://github.com/dassin-alan/aab-agent-skill-pack) 保留三套平台版本。我维护技能索引、只读安装预览和测试。 |
-| 科研与信号 | 用 [Research Workflow](https://github.com/dassin-alan/research-workflow) 追踪从实验方案到归档的证据。也可单独用 [Physics Signal Modeling](https://github.com/dassin-alan/research-workflow/tree/main/skills/physics-signal-modeling) 检查 NumPy 数组中的饱和、跳变和数据泄漏。 |
-| 骨骼动画 | 用 [2D Rig Production](https://github.com/dassin-alan/2d-rig-production) 检查分层 PNG，跟着机器人示例制作便携式 HTML 播放器。 |
-| 短剧制作 | [Short Drama Workflow](https://github.com/dassin-alan/short-drama-workflow) 提供原创离线预检工具和 30 秒纸面样例。五项上游技能可从 [Drama Skills](https://github.com/zenstory-ai/drama-skills/tree/v0.14.0) 按需获取。 |
+- **[TxnForge](https://github.com/dassin-alan/txnforge)** · 让两个事务从同一份快照开始，比较不同隔离级别下哪些写入能提交。
+- **[RunForge](https://github.com/dassin-alan/runforge)** · 让任务失败后推进虚拟时钟，观察重试和资源锁如何相互影响。
+- **[Concurrent JSON Store](https://github.com/dassin-alan/concurrent-json-store)** · 让多个线程在同一存储实例中更新计数器，观察 JSON 文件如何原子替换。
+- **[Reliable Job Queue](https://github.com/dassin-alan/reliable-job-queue)** · 模拟工作进程中断并推进时钟，观察 SQLite 队列如何在租约到期时收回任务。
+
+## AI 智能体与评测
+
+- **[AgentFlow Studio](https://github.com/dassin-alan/agentflow-studio)** · 协调多个智能体，共同完成开发任务。
+- **[AgentBench Studio](https://github.com/dassin-alan/agentbench-studio)** · 对比不同智能体根据同一份需求生成的前端页面。
+- **[Agent Workflow Evals](https://github.com/dassin-alan/agent-workflow-evals)** · 用合成案例离线对比两套策略如何处理授权、任务中断和证据缺失。
+
+## 科研与建模
+
+- **[Research Workflow](https://github.com/dassin-alan/research-workflow)** · 跟踪实验方案、结果和归档材料之间的证据关系。
+- **[Physics Signal Modeling](https://github.com/dassin-alan/research-workflow/tree/main/skills/physics-signal-modeling)** · 检查 NumPy 数组中的信号饱和、突变和数据泄漏。
+- **[Modeling Workflow Skills](https://github.com/dassin-alan/modeling-workflow-skills)** · 核对论文指标与 JSON、CSV 结果，离线检查提交材料和压缩包条目。
+
+## 创意制作
+
+- **[2D Rig Production](https://github.com/dassin-alan/2d-rig-production)** · 检查分层 PNG，跟着机器人示例制作便携式 HTML 动画。
+- **[Short Drama Workflow](https://github.com/dassin-alan/short-drama-workflow)** · 用我编写的离线工具预检 30 秒短剧纸面样例。五项上游技能可从 [Drama Skills](https://github.com/zenstory-ai/drama-skills/tree/v0.14.0) 单独获取。
 
 ## 更多项目
 
-- **AI 开发** · 用 [AgentFlow](https://github.com/dassin-alan/agentflow-studio) 协调多个智能体，用 [AgentBench](https://github.com/dassin-alan/agentbench-studio) 比较它们生成的前端。
-- **资源调度** · [ChronosLab](https://github.com/dassin-alan/chronoslab) 探索科研设备预约冲突，[SignalGrid](https://github.com/dassin-alan/signalgrid) 模拟城市应急调度。
-- **游戏** · [GreyZoneFPS](https://github.com/dassin-alan/GreyZoneFPS) 是第一人称射击原型，提供 Unity 和浏览器演示。
+- **[Project Workflow Skills](https://github.com/dassin-alan/project-workflow-skills)** · 整理项目交接证据，并将恢复的 Git 快照与已审核的文件清单逐项比对。
+- **[AAB Agent Skill Pack](https://github.com/dassin-alan/aab-agent-skill-pack)** · 浏览上游技能的三套平台版本。我维护索引、只读安装预览和测试。
+- **[ChronosLab](https://github.com/dassin-alan/chronoslab)** · 模拟科研团队同时预约一台设备时的排程冲突。
+- **[SignalGrid](https://github.com/dassin-alan/signalgrid)** · 模拟城市应急调度。
+- **[GreyZoneFPS](https://github.com/dassin-alan/GreyZoneFPS)** · 体验第一人称射击原型的 Unity 和浏览器演示。

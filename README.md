@@ -2,28 +2,46 @@
 
 [简体中文](README.zh-CN.md)
 
-I build tools for coordinating AI agents and simulators for exploring how software behaves when work overlaps or fails.
+I build explorable worlds, from a portfolio you can drive through to a neighborhood seen by a stray cat. My engineering projects explore how concurrent tasks recover from failures and how to verify the work of AI agents.
 
-## Three experiments to try
+## Featured Projects
+
+Download each repository first. Use a WebGL 2 browser for the first two projects and Git with Node.js 24 or later for the third.
 
 | Project | What to try |
 | --- | --- |
-| [TxnForge](https://github.com/dassin-alan/txnforge) | Run two transactions against the same snapshot. Compare which writes commit under different isolation levels. |
-| [RunForge](https://github.com/dassin-alan/runforge) | Follow a workflow through a failed step. Advance the virtual clock and watch how retries and resource locks interact. |
-| [Local Agent Orchestrator](https://github.com/dassin-alan/local-agent-orchestrator) | Give a simulated agent an isolated Git worktree. Follow the change through validation and a separate read-only review. |
+| [Dass Portfolio](https://github.com/dassin-alan/dass-portfolio) | Open `site/world.html` offline and drive between six buildings. Switch to `site/index.html` to read seven project stories. |
+| [Wutongli](https://github.com/dassin-alan/wutongli) | Open `index.html` and guide an orange tabby from the red stool to the awning. Follow the rooftops to the square. |
+| [Local Agent Orchestrator](https://github.com/dassin-alan/local-agent-orchestrator) | Run `npm ci` and `npm test` to follow a simulated agent through an isolated Git worktree, automated checks and read-only review. |
 
-## Agent Skills
+## Engineering
 
-| Area | Start here |
-| --- | --- |
-| Engineering | [Project Workflow Skills](https://github.com/dassin-alan/project-workflow-skills) covers handoffs and delivery checks. Its Python tool compares a restored Git snapshot with an approved manifest. |
-| Agent setup | [AAB Agent Skill Pack](https://github.com/dassin-alan/aab-agent-skill-pack) preserves three platform variants. I maintain the index, read-only installation preview and tests. |
-| Research | [Research Workflow](https://github.com/dassin-alan/research-workflow) tracks evidence from protocol to archive. The standalone [Physics Signal Modeling](https://github.com/dassin-alan/research-workflow/tree/main/skills/physics-signal-modeling) skill checks NumPy arrays for saturation, jumps and leakage. |
-| Animation | [2D Rig Production](https://github.com/dassin-alan/2d-rig-production) checks layered PNGs and builds a portable HTML player. Try it with the sample robot. |
-| Short drama | [Short Drama Workflow](https://github.com/dassin-alan/short-drama-workflow) adds an original offline preflight tool and a 30-second paper example. Five upstream skills are available separately from [Drama Skills](https://github.com/zenstory-ai/drama-skills/tree/v0.14.0). |
+- **[TxnForge](https://github.com/dassin-alan/txnforge)** · Start two transactions from one snapshot and compare which writes commit at each isolation level.
+- **[RunForge](https://github.com/dassin-alan/runforge)** · Advance a virtual clock after a task fails to see how retries interact with resource locks.
+- **[Concurrent JSON Store](https://github.com/dassin-alan/concurrent-json-store)** · Run a shared counter to see how a single store instance coordinates thread updates and replaces its JSON file atomically.
+- **[Reliable Job Queue](https://github.com/dassin-alan/reliable-job-queue)** · Stop a worker and advance the clock to see a SQLite queue reclaim a job when its lease expires.
 
-## More projects
+## AI Agents & Evaluation
 
-- **AI development** · [AgentFlow](https://github.com/dassin-alan/agentflow-studio) coordinates multiple agents. [AgentBench](https://github.com/dassin-alan/agentbench-studio) compares the frontends they produce.
-- **Scheduling** · [ChronosLab](https://github.com/dassin-alan/chronoslab) explores competing reservations for research equipment. [SignalGrid](https://github.com/dassin-alan/signalgrid) simulates urban emergency dispatch.
-- **Games** · [GreyZoneFPS](https://github.com/dassin-alan/GreyZoneFPS) is a first-person shooter prototype with Unity and browser demos.
+- **[AgentFlow Studio](https://github.com/dassin-alan/agentflow-studio)** · Coordinate several agents working on the same development task.
+- **[AgentBench Studio](https://github.com/dassin-alan/agentbench-studio)** · Compare the frontends that different agents build for the same brief.
+- **[Agent Workflow Evals](https://github.com/dassin-alan/agent-workflow-evals)** · Compare two policies offline on synthetic cases involving permissions, interrupted work and missing evidence.
+
+## Research & Modeling
+
+- **[Research Workflow](https://github.com/dassin-alan/research-workflow)** · Track research evidence from the first experimental protocol through archival.
+- **[Physics Signal Modeling](https://github.com/dassin-alan/research-workflow/tree/main/skills/physics-signal-modeling)** · Check NumPy arrays for saturation, sudden jumps and data leakage.
+- **[Modeling Workflow Skills](https://github.com/dassin-alan/modeling-workflow-skills)** · Check reported metrics against JSON and CSV results, then inspect submission files and ZIP entries offline.
+
+## Creative Production
+
+- **[2D Rig Production](https://github.com/dassin-alan/2d-rig-production)** · Check layered PNG files and turn the sample robot into a portable HTML animation.
+- **[Short Drama Workflow](https://github.com/dassin-alan/short-drama-workflow)** · Try my offline preflight tool on a 30-second paper example. Five upstream skills are available separately from [Drama Skills](https://github.com/zenstory-ai/drama-skills/tree/v0.14.0).
+
+## More Projects
+
+- **[Project Workflow Skills](https://github.com/dassin-alan/project-workflow-skills)** · Prepare a handoff and compare a restored Git snapshot with an approved file manifest.
+- **[AAB Agent Skill Pack](https://github.com/dassin-alan/aab-agent-skill-pack)** · Explore three platform variants of the upstream skills. I maintain the index, read-only installation preview and tests.
+- **[ChronosLab](https://github.com/dassin-alan/chronoslab)** · Explore what happens when researchers compete for equipment reservations.
+- **[SignalGrid](https://github.com/dassin-alan/signalgrid)** · Simulate emergency dispatch across a city.
+- **[GreyZoneFPS](https://github.com/dassin-alan/GreyZoneFPS)** · Try a first-person shooter prototype in Unity or a browser.
