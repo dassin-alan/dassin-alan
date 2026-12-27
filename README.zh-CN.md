@@ -1,47 +1,40 @@
-# Dass
+# 你好，我是 Dass
 
-[English](README.md)
+[English](README.md) · [项目索引](PROJECTS.zh-CN.md)
 
-我做了一个可以开车逛的作品集，也做了一款从猫的视角探索街区的游戏。我的工程项目关注并发任务的故障恢复，以及如何核验智能体的工作结果。
+我做浏览器里的 3D 世界，也研究程序出错后怎样恢复。你可以开车逛我的作品集，或者从一个迟到的任务回执开始，看看同名进程怎样误认别人的工作。
 
-## 精选项目
+## 两个可以探索的世界
 
-下载相应仓库后，在支持 WebGL 2 的浏览器中打开前两个项目的本地页面。第三个项目需要 Git 和 Node.js 24 或更高版本。
-
-| 项目 | 动手试试 |
+| [开车逛作品集](https://dassin-alan.github.io/dass-portfolio/world.html) | [跟着橘猫走屋顶](https://dassin-alan.github.io/wutongli/index.html#tour) |
 | --- | --- |
-| [Dass Portfolio](https://github.com/dassin-alan/dass-portfolio) | 在本地打开 `site/world.html`，开车探访六座建筑。也可以打开 `site/index.html`，直接阅读七个项目的故事。 |
-| [Wutongli](https://github.com/dassin-alan/wutongli) | 打开 `index.html`，让橘猫从红凳跳上雨棚，沿屋顶走到广场。 |
-| [Local Agent Orchestrator](https://github.com/dassin-alan/local-agent-orchestrator) | 依次运行 `npm ci` 和 `npm test`，跟踪模拟智能体在独立 Git 工作树中的修改、自动检查和只读审查。 |
+| [![山谷公路上的车](images/driving.png)](https://dassin-alan.github.io/dass-portfolio/world.html) | [![从猫的视角看街巷](images/rooftops.png)](https://dassin-alan.github.io/wutongli/index.html#tour) |
+| 进六栋建筑看看，或打开[阅读版](https://dassin-alan.github.io/dass-portfolio/) · [29 秒录屏](https://github.com/dassin-alan/dass-portfolio/releases/download/v11.0.0/drive.mp4) | 走过十个地点回到纸箱。按移动键随时接管。 |
+| [Dass Portfolio](https://github.com/dassin-alan/dass-portfolio) · [案例](https://github.com/dassin-alan/dass-portfolio/blob/v11.0.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/dass-portfolio/pull/1) · [CI](https://github.com/dassin-alan/dass-portfolio/actions/runs/52057223871) · [v11.0.0](https://github.com/dassin-alan/dass-portfolio/releases/tag/v11.0.0) | [梧桐里](https://github.com/dassin-alan/wutongli) · [案例](https://github.com/dassin-alan/wutongli/blob/v0.5.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/wutongli/pull/1) · [CI](https://github.com/dassin-alan/wutongli/actions/runs/52057879096) · [v0.5.0](https://github.com/dassin-alan/wutongli/releases/tag/v0.5.0) |
 
-## 软件工程
+## 可靠性与事务隔离
 
-- **[TxnForge](https://github.com/dassin-alan/txnforge)** · 让两个事务从同一份快照开始，比较不同隔离级别下哪些写入能提交。
-- **[RunForge](https://github.com/dassin-alan/runforge)** · 让任务失败后推进虚拟时钟，观察重试和资源锁如何相互影响。
-- **[Concurrent JSON Store](https://github.com/dassin-alan/concurrent-json-store)** · 让多个线程在同一存储实例中更新计数器，观察 JSON 文件如何原子替换。
-- **[Reliable Job Queue](https://github.com/dassin-alan/reliable-job-queue)** · 模拟工作进程中断并推进时钟，观察 SQLite 队列如何在租约到期时收回任务。
+**[Reliable Job Queue](https://github.com/dassin-alan/reliable-job-queue)** · [案例](https://github.com/dassin-alan/reliable-job-queue/blob/v0.2.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/reliable-job-queue/pull/1) · [CI](https://github.com/dassin-alan/reliable-job-queue/actions/runs/52057211524) · [v0.2.0](https://github.com/dassin-alan/reliable-job-queue/releases/tag/v0.2.0)
 
-## AI 智能体与评测
+进程重启后复用了同一个名字，旧回执还能完成新任务吗？用 SQLite 重现这个时序，查看按租约校验的修复和[重试开销](https://github.com/dassin-alan/reliable-job-queue/blob/v0.2.0/docs/benchmark.md)。
 
-- **[AgentFlow Studio](https://github.com/dassin-alan/agentflow-studio)** · 协调多个智能体，共同完成开发任务。
-- **[AgentBench Studio](https://github.com/dassin-alan/agentbench-studio)** · 对比不同智能体根据同一份需求生成的前端页面。
-- **[Agent Workflow Evals](https://github.com/dassin-alan/agent-workflow-evals)** · 用合成案例离线对比两套策略如何处理授权、任务中断和证据缺失。
+**[TxnForge](https://github.com/dassin-alan/txnforge)** · [案例](https://github.com/dassin-alan/txnforge/blob/v1.1.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/txnforge/pull/1) · [CI](https://github.com/dassin-alan/txnforge/actions/runs/52057218314) · [v1.1.0](https://github.com/dassin-alan/txnforge/releases/tag/v1.1.0)
 
-## 科研与建模
+两名值班员都以为对方会留下。用同一组读写对比快照隔离和可串行化，再交换提交顺序。
 
-- **[Research Workflow](https://github.com/dassin-alan/research-workflow)** · 跟踪实验方案、结果和归档材料之间的证据关系。
-- **[Physics Signal Modeling](https://github.com/dassin-alan/research-workflow/tree/main/skills/physics-signal-modeling)** · 检查 NumPy 数组中的信号饱和、突变和数据泄漏。
-- **[Modeling Workflow Skills](https://github.com/dassin-alan/modeling-workflow-skills)** · 核对论文指标与 JSON、CSV 结果，离线检查提交材料和压缩包条目。
+## 智能体工作流与评测
 
-## 创意制作
+**[Agent Workflow Evals](https://github.com/dassin-alan/agent-workflow-evals)** · [案例](https://github.com/dassin-alan/agent-workflow-evals/blob/v0.2.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/agent-workflow-evals/pull/1) · [CI](https://github.com/dassin-alan/agent-workflow-evals/actions/runs/52057204890) · [v0.2.0](https://github.com/dassin-alan/agent-workflow-evals/releases/tag/v0.2.0)
 
-- **[2D Rig Production](https://github.com/dassin-alan/2d-rig-production)** · 检查分层 PNG，跟着机器人示例制作便携式 HTML 动画。
-- **[Short Drama Workflow](https://github.com/dassin-alan/short-drama-workflow)** · 用我编写的离线工具预检 30 秒短剧纸面样例。五项上游技能可从 [Drama Skills](https://github.com/zenstory-ai/drama-skills/tree/v0.14.0) 单独获取。
+在 45 个固定案例上，严格策略改变了 16 个判断，另有 2 个案例只改变规则顺序。可下载离线报告逐条核对。
 
-## 更多项目
+**[AgentFlow Studio](https://github.com/dassin-alan/agentflow-studio)** · [案例](https://github.com/dassin-alan/agentflow-studio/blob/v0.3.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/agentflow-studio/pull/1) · [CI](https://github.com/dassin-alan/agentflow-studio/actions/runs/52057922102) · [v0.3.0](https://github.com/dassin-alan/agentflow-studio/releases/tag/v0.3.0)
 
-- **[Project Workflow Skills](https://github.com/dassin-alan/project-workflow-skills)** · 整理项目交接证据，并将恢复的 Git 快照与已审核的文件清单逐项比对。
-- **[AAB Agent Skill Pack](https://github.com/dassin-alan/aab-agent-skill-pack)** · 浏览上游技能的三套平台版本。我维护索引、只读安装预览和测试。
-- **[ChronosLab](https://github.com/dassin-alan/chronoslab)** · 模拟科研团队同时预约一台设备时的排程冲突。
-- **[SignalGrid](https://github.com/dassin-alan/signalgrid)** · 模拟城市应急调度。
-- **[GreyZoneFPS](https://github.com/dassin-alan/GreyZoneFPS)** · 体验第一人称射击原型的 Unity 和浏览器演示。
+[打开本地工作台](https://dassin-alan.github.io/agentflow-studio/)，手动记录任务结果，尝试导入旧版本。工作台不调用模型。
+
+## 工程笔记
+
+- [画布还在，画面恢复了吗？](notes/render-recovery.md)
+- [导入被拒绝后，自动保存仍可能覆盖工作](notes/preserve-work.md)
+
+开发中使用了 AI 辅助。队列和 TxnForge 从工程基准演化而来，仓库内记录了本轮修改、依赖和已知限制。其余研究、创作工具与原型见[项目索引](PROJECTS.zh-CN.md)。
