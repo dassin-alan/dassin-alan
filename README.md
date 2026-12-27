@@ -1,47 +1,40 @@
-# Dass
+# Hi, I’m Dass
 
-[简体中文](README.zh-CN.md)
+[简体中文](README.zh-CN.md) · [Project index](PROJECTS.md)
 
-I build explorable worlds, from a portfolio you can drive through to a neighborhood seen by a stray cat. My engineering projects explore how concurrent tasks recover from failures and how to verify the work of AI agents.
+I build 3D worlds in the browser and study how software recovers from failure. You can drive through my portfolio or start with a queue bug where two workers share a name.
 
-## Featured Projects
+## Two worlds to explore
 
-Download each repository first. Use a WebGL 2 browser for the first two projects and Git with Node.js 24 or later for the third.
-
-| Project | What to try |
+| [Drive through the portfolio](https://dassin-alan.github.io/dass-portfolio/world.html) | [Follow a tabby across the rooftops](https://dassin-alan.github.io/wutongli/index.html#tour) |
 | --- | --- |
-| [Dass Portfolio](https://github.com/dassin-alan/dass-portfolio) | Open `site/world.html` offline and drive between six buildings. Switch to `site/index.html` to read seven project stories. |
-| [Wutongli](https://github.com/dassin-alan/wutongli) | Open `index.html` and guide an orange tabby from the red stool to the awning. Follow the rooftops to the square. |
-| [Local Agent Orchestrator](https://github.com/dassin-alan/local-agent-orchestrator) | Run `npm ci` and `npm test` to follow a simulated agent through an isolated Git worktree, automated checks and read-only review. |
+| [![Driving through the valley](images/driving.png)](https://dassin-alan.github.io/dass-portfolio/world.html) | [![The neighborhood at cat height](images/rooftops.png)](https://dassin-alan.github.io/wutongli/index.html#tour) |
+| Visit six interiors or open the [reader](https://dassin-alan.github.io/dass-portfolio/) · [29 s tour](https://github.com/dassin-alan/dass-portfolio/releases/download/v11.0.0/drive.mp4) | Ten stops lead back to the box. Press a movement key to take over. |
+| [Dass Portfolio](https://github.com/dassin-alan/dass-portfolio) · [Case](https://github.com/dassin-alan/dass-portfolio/blob/v11.0.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/dass-portfolio/pull/1) · [CI](https://github.com/dassin-alan/dass-portfolio/actions/runs/52057223871) · [v11.0.0](https://github.com/dassin-alan/dass-portfolio/releases/tag/v11.0.0) | [Wutongli](https://github.com/dassin-alan/wutongli) · [Case](https://github.com/dassin-alan/wutongli/blob/v0.5.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/wutongli/pull/1) · [CI](https://github.com/dassin-alan/wutongli/actions/runs/52057879096) · [v0.5.0](https://github.com/dassin-alan/wutongli/releases/tag/v0.5.0) |
 
-## Engineering
+## Reliability and transaction isolation
 
-- **[TxnForge](https://github.com/dassin-alan/txnforge)** · Start two transactions from one snapshot and compare which writes commit at each isolation level.
-- **[RunForge](https://github.com/dassin-alan/runforge)** · Advance a virtual clock after a task fails to see how retries interact with resource locks.
-- **[Concurrent JSON Store](https://github.com/dassin-alan/concurrent-json-store)** · Run a shared counter to see how a single store instance coordinates thread updates and replaces its JSON file atomically.
-- **[Reliable Job Queue](https://github.com/dassin-alan/reliable-job-queue)** · Stop a worker and advance the clock to see a SQLite queue reclaim a job when its lease expires.
+**[Reliable Job Queue](https://github.com/dassin-alan/reliable-job-queue)** · [Case](https://github.com/dassin-alan/reliable-job-queue/blob/v0.2.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/reliable-job-queue/pull/1) · [CI](https://github.com/dassin-alan/reliable-job-queue/actions/runs/52057211524) · [v0.2.0](https://github.com/dassin-alan/reliable-job-queue/releases/tag/v0.2.0)
 
-## AI Agents & Evaluation
+Can a late acknowledgement finish another worker’s job? Reproduce the race in SQLite, inspect the lease check and [measure retry costs](https://github.com/dassin-alan/reliable-job-queue/blob/v0.2.0/docs/benchmark.md).
 
-- **[AgentFlow Studio](https://github.com/dassin-alan/agentflow-studio)** · Coordinate several agents working on the same development task.
-- **[AgentBench Studio](https://github.com/dassin-alan/agentbench-studio)** · Compare the frontends that different agents build for the same brief.
-- **[Agent Workflow Evals](https://github.com/dassin-alan/agent-workflow-evals)** · Compare two policies offline on synthetic cases involving permissions, interrupted work and missing evidence.
+**[TxnForge](https://github.com/dassin-alan/txnforge)** · [Case](https://github.com/dassin-alan/txnforge/blob/v1.1.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/txnforge/pull/1) · [CI](https://github.com/dassin-alan/txnforge/actions/runs/52057218314) · [v1.1.0](https://github.com/dassin-alan/txnforge/releases/tag/v1.1.0)
 
-## Research & Modeling
+Two people each think the other will stay on call. Replay the same writes under snapshot and serializable isolation, then reverse the commit order.
 
-- **[Research Workflow](https://github.com/dassin-alan/research-workflow)** · Track research evidence from the first experimental protocol through archival.
-- **[Physics Signal Modeling](https://github.com/dassin-alan/research-workflow/tree/main/skills/physics-signal-modeling)** · Check NumPy arrays for saturation, sudden jumps and data leakage.
-- **[Modeling Workflow Skills](https://github.com/dassin-alan/modeling-workflow-skills)** · Check reported metrics against JSON and CSV results, then inspect submission files and ZIP entries offline.
+## Agent workflows and evaluation
 
-## Creative Production
+**[Agent Workflow Evals](https://github.com/dassin-alan/agent-workflow-evals)** · [Case](https://github.com/dassin-alan/agent-workflow-evals/blob/v0.2.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/agent-workflow-evals/pull/1) · [CI](https://github.com/dassin-alan/agent-workflow-evals/actions/runs/52057204890) · [v0.2.0](https://github.com/dassin-alan/agent-workflow-evals/releases/tag/v0.2.0)
 
-- **[2D Rig Production](https://github.com/dassin-alan/2d-rig-production)** · Check layered PNG files and turn the sample robot into a portable HTML animation.
-- **[Short Drama Workflow](https://github.com/dassin-alan/short-drama-workflow)** · Try my offline preflight tool on a 30-second paper example. Five upstream skills are available separately from [Drama Skills](https://github.com/zenstory-ai/drama-skills/tree/v0.14.0).
+Of 45 fixed cases, 16 changed decisions and two only changed rule order. The downloadable offline report shows which rules fired.
 
-## More Projects
+**[AgentFlow Studio](https://github.com/dassin-alan/agentflow-studio)** · [Case](https://github.com/dassin-alan/agentflow-studio/blob/v0.3.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/agentflow-studio/pull/1) · [CI](https://github.com/dassin-alan/agentflow-studio/actions/runs/52057922102) · [v0.3.0](https://github.com/dassin-alan/agentflow-studio/releases/tag/v0.3.0)
 
-- **[Project Workflow Skills](https://github.com/dassin-alan/project-workflow-skills)** · Prepare a handoff and compare a restored Git snapshot with an approved file manifest.
-- **[AAB Agent Skill Pack](https://github.com/dassin-alan/aab-agent-skill-pack)** · Explore three platform variants of the upstream skills. I maintain the index, read-only installation preview and tests.
-- **[ChronosLab](https://github.com/dassin-alan/chronoslab)** · Explore what happens when researchers compete for equipment reservations.
-- **[SignalGrid](https://github.com/dassin-alan/signalgrid)** · Simulate emergency dispatch across a city.
-- **[GreyZoneFPS](https://github.com/dassin-alan/GreyZoneFPS)** · Try a first-person shooter prototype in Unity or a browser.
+[Open the workspace](https://dassin-alan.github.io/agentflow-studio/), record results by hand and try importing an older run. The app makes no model calls.
+
+## Engineering notes
+
+- [A visible canvas can still be blank](notes/render-recovery.md)
+- [When rejecting an import still risks losing work](notes/preserve-work.md)
+
+I use AI assistance in development. The queue and TxnForge build on engineering benchmarks. Each featured repository documents its origins, changes and limits. The [project index](PROJECTS.md) also covers research, creative tools and prototypes.
