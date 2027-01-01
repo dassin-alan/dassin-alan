@@ -4,7 +4,7 @@
 
 前两个作品可以在浏览器里直接体验，后六个项目提供本地示例。每一项都附上一个可以自己验证的工程问题。
 
-## 交互世界
+## 交互体验
 
 ### [Dass Portfolio](https://github.com/dassin-alan/dass-portfolio)
 
@@ -12,13 +12,13 @@
 
 [怎样确认画布真的恢复了？](notes/render-recovery.md) 跟随 Chromium 测试，触发上下文丢失、检查备用入口，再次采样像素。
 
-### [梧桐里](https://github.com/dassin-alan/wutongli)
+### [AgentFlow Studio](https://github.com/dassin-alan/agentflow-studio)
 
-从橘猫的视角探索连通的三片街区。[开始屋顶导览](https://dassin-alan.github.io/wutongli/index.html#tour)，按移动键随时接管。
+[打开工作台](https://dassin-alan.github.io/agentflow-studio/)，在浏览器中查看工作流的执行记录。
 
-[不同帧率下的路线回放](https://github.com/dassin-alan/wutongli/blob/main/docs/engineering.md) 记录了回程路上的一只箱子如何暴露出路径问题。
+[导入失败时怎样保护存档？](notes/preserve-work.md) 对比启动加载与手动导入，检查自动保存会不会覆盖旧数据。
 
-## AI 开发工具
+## 开发工具与调度
 
 ### [AgentDeck](https://github.com/dassin-alan/agentdeck)
 
@@ -26,11 +26,11 @@
 
 [执行时间和回执怎样分别计算？](notes/task-receipts.md) 签收最后一份报告后，计数增加，执行时间保持不变。
 
-### [AgentBench Studio](https://github.com/dassin-alan/agentbench-studio)
+### [ChronosLab](https://github.com/dassin-alan/chronoslab)
 
-在两个可信的本地前端上执行同一组 Playwright 测试。[运行 Windows 内置示例](https://github.com/dassin-alan/agentbench-studio#使用内置示例)，检查故意设置的详情按钮故障。
+用 Node.js 20 或更高版本运行 `npm start`。比较精确搜索和快速排程，观察临时设备故障会影响哪些后续实验。
 
-[一张截图来自哪个视口？](notes/evidence.md) 两次运行的证据被混用，可能让分数虚高。
+运行 `npm test` 检查调度规则。
 
 ## 可靠性与评测
 
@@ -62,6 +62,4 @@
 
 ---
 
-**延伸阅读** · [AgentFlow Studio](https://dassin-alan.github.io/agentflow-studio/) 的[导入失败与本地存档保护](notes/preserve-work.md)。
-
-开发中使用了 AI 辅助。各项目的来源和素材范围请参阅[队列项目来源](https://github.com/dassin-alan/reliable-job-queue/blob/main/PROVENANCE.md)、[AgentDeck 第三方声明](https://github.com/dassin-alan/agentdeck/blob/main/THIRD_PARTY_NOTICES.md)和[梧桐里素材说明](https://github.com/dassin-alan/wutongli/blob/main/ASSET_LICENSES.md)。
+开发中使用了 AI 辅助。参阅[队列项目来源](https://github.com/dassin-alan/reliable-job-queue/blob/main/PROVENANCE.md)、[AgentDeck 第三方声明](https://github.com/dassin-alan/agentdeck/blob/main/THIRD_PARTY_NOTICES.md)和[作品集素材说明](https://github.com/dassin-alan/dass-portfolio/blob/main/THIRD_PARTY_NOTICES.md)。

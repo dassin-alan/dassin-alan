@@ -4,12 +4,11 @@
 
 我做 AI 开发工具，也做可以自由探索的三维世界。我喜欢追查那些一眼看不出来的故障。页面能操作，画布却一片空白。子任务已经跑完，结果却还在等人签收。
 
-## 两个可以探索的世界
+## 走进作品集
 
-| [开车逛 Dass Portfolio](https://dassin-alan.github.io/dass-portfolio/world.html) | [跟着橘猫逛梧桐里](https://dassin-alan.github.io/wutongli/index.html#tour) |
-| --- | --- |
-| [![沿山谷公路驶向工作室](images/driving.png)](https://dassin-alan.github.io/dass-portfolio/world.html) | [![从橘猫的视角看梧桐里的街巷](images/rooftops.png)](https://dassin-alan.github.io/wutongli/index.html#tour) |
-| 停车后，走进六栋建筑看看。[源码](https://github.com/dassin-alan/dass-portfolio) | 屋顶导览途中，按移动键就能接管橘猫。[源码](https://github.com/dassin-alan/wutongli) |
+[![沿山谷公路驶向工作室](images/driving.png)](https://dassin-alan.github.io/dass-portfolio/world.html)
+
+[开车逛小镇](https://dassin-alan.github.io/dass-portfolio/world.html)，停好车就能走进六栋建筑。也可以看 [Dass Portfolio 源码](https://github.com/dassin-alan/dass-portfolio)。
 
 ## AI 开发工具
 
@@ -17,9 +16,9 @@
 
 把测试从第 60 秒提前到第 10 秒，130 秒的工作就能在 80 秒内完成。再签收最后一份报告，看看哪个数字变了。这套非官方 T3 Code 扩展的演示使用合成任务，可以脱离宿主运行。
 
-**[AgentBench Studio](https://github.com/dassin-alan/agentbench-studio)** · [运行双项目示例](https://github.com/dassin-alan/agentbench-studio#使用内置示例)
+**[AgentFlow Studio](https://github.com/dassin-alan/agentflow-studio)** · [打开工作台](https://dassin-alan.github.io/agentflow-studio/)
 
-让两个本地前端跑同一组 Playwright 测试。其中一个详情按钮故意做坏了。沿着失败的断言，找到对应的浏览器日志和截图。
+旧版客户端读不懂新版存档。怎样避免空白工作区自动覆盖它？[跟踪一次导入失败](notes/preserve-work.md)。
 
 ## 可靠性与评测
 
@@ -31,6 +30,10 @@
 
 45 个合成场景里，16 项最终判定变化，另有 2 项规则顺序变化。逐条对照规则的严重程度，才能看见第 19 项差异。
 
+**[ChronosLab](https://github.com/dassin-alan/chronoslab)**
+
+实验设备临时停机后，哪些任务必须推迟？调整设备可用时段，检查人员冲突和前置依赖，再撤销改动。
+
 ## 工程笔记
 
 - [画布还在，WebGL 还在绘制吗？](notes/render-recovery.md)
@@ -40,8 +43,8 @@
 
 ## 更多项目
 
-[科研记录](https://github.com/dassin-alan/research-workflow) · [建模提交检查](https://github.com/dassin-alan/modeling-workflow-skills) · [排程实验](https://github.com/dassin-alan/chronoslab) · [查看完整精选目录](PROJECTS.zh-CN.md)
+[科研记录](https://github.com/dassin-alan/research-workflow) · [建模与论文检查](https://github.com/dassin-alan/modeling-workflow-skills) · [查看完整精选目录](PROJECTS.zh-CN.md)
 
 ## 开发与来源
 
-我在开发和测试中使用 AI 辅助。队列项目源自[工程基准](https://github.com/dassin-alan/reliable-job-queue/blob/main/PROVENANCE.md)。复用代码或素材前，请核对各项目的许可范围，包括[作品集第三方声明](https://github.com/dassin-alan/dass-portfolio/blob/main/THIRD_PARTY_NOTICES.md)和[梧桐里素材来源](https://github.com/dassin-alan/wutongli/blob/main/ASSET_LICENSES.md)。
+我在开发和测试中使用 AI 辅助。可查阅[队列项目来源](https://github.com/dassin-alan/reliable-job-queue/blob/main/PROVENANCE.md)和[作品集第三方声明](https://github.com/dassin-alan/dass-portfolio/blob/main/THIRD_PARTY_NOTICES.md)。
