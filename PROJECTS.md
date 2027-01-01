@@ -4,7 +4,7 @@
 
 The first two run in a browser. The other six have local examples. Each entry points to a specific behavior you can check.
 
-## Interactive worlds
+## Interactive projects
 
 ### [Dass Portfolio](https://github.com/dassin-alan/dass-portfolio)
 
@@ -12,13 +12,13 @@ Drive through a small town or read the same project stories without WebGL. [Star
 
 [Recovering from a blank canvas](notes/render-recovery.md) follows a Chromium test through context loss, a fallback link and a second pixel sample.
 
-### [Wutongli](https://github.com/dassin-alan/wutongli)
+### [AgentFlow Studio](https://github.com/dassin-alan/agentflow-studio)
 
-Explore three connected blocks at cat height. [Join the rooftop tour](https://dassin-alan.github.io/wutongli/index.html#tour) and take over with a movement key.
+[Open the workspace](https://dassin-alan.github.io/agentflow-studio/) and inspect workflow runs in your browser.
 
-[Replaying the route at different frame rates](https://github.com/dassin-alan/wutongli/blob/main/docs/engineering.md) explains how a crate on the return path exposed a routing problem.
+[Protecting saved work when an import fails](notes/preserve-work.md) compares startup recovery with manual import. See when autosave must pause.
 
-## AI developer tools
+## Developer tools and scheduling
 
 ### [AgentDeck](https://github.com/dassin-alan/agentdeck)
 
@@ -26,11 +26,11 @@ Inspect overlapping tasks, delivery and acknowledgement. [Build the standalone v
 
 [Timing the work and tracking receipts](notes/task-receipts.md) shows why accepting the last report leaves elapsed time unchanged.
 
-### [AgentBench Studio](https://github.com/dassin-alan/agentbench-studio)
+### [ChronosLab](https://github.com/dassin-alan/chronoslab)
 
-Compare two trusted local frontends under the same Playwright steps. [Run the Windows demo](https://github.com/dassin-alan/agentbench-studio#使用内置示例) with its intentionally broken details button.
+Run `npm start` with Node.js 20 or later. Compare exact search and fast scheduling, then take one instrument offline and trace the downstream impact.
 
-[Checking the viewport behind a screenshot](notes/evidence.md) shows how evidence from two runs can inflate a score.
+Run `npm test` to check the scheduling rules.
 
 ## Reliability & evaluation
 
@@ -62,6 +62,4 @@ Compare claims in a paper with JSON results, CSV rows and submission files. [Che
 
 ---
 
-**Another engineering note** · [Protecting saved work when an import fails](notes/preserve-work.md) in [AgentFlow Studio](https://dassin-alan.github.io/agentflow-studio/).
-
-I use AI assistance in development. See the [queue’s origins](https://github.com/dassin-alan/reliable-job-queue/blob/main/PROVENANCE.md), [AgentDeck notices](https://github.com/dassin-alan/agentdeck/blob/main/THIRD_PARTY_NOTICES.md) and [game asset credits](https://github.com/dassin-alan/wutongli/blob/main/ASSET_LICENSES.md) for project-specific context.
+I use AI assistance in development. See the [queue’s origins](https://github.com/dassin-alan/reliable-job-queue/blob/main/PROVENANCE.md), [AgentDeck notices](https://github.com/dassin-alan/agentdeck/blob/main/THIRD_PARTY_NOTICES.md) and [portfolio asset notices](https://github.com/dassin-alan/dass-portfolio/blob/main/THIRD_PARTY_NOTICES.md).

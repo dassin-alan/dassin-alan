@@ -7,7 +7,7 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = "https://github.com/dassin-alan/"
-FEATURED = {"dass-portfolio", "wutongli", "agentdeck", "agentbench-studio",
+FEATURED = {"dass-portfolio", "agentflow-studio", "agentdeck", "chronoslab",
             "reliable-job-queue", "agent-workflow-evals"}
 INDEX = FEATURED | {"research-workflow", "modeling-workflow-skills"}
 errors = []
@@ -22,6 +22,15 @@ def links(path):
 def check_local(path, target):
     url = urlsplit(target)
     if url.scheme == "https" and url.hostname:
+        # Notes and Pages links must use projects in the reviewed public catalog.
+        parts = unquote(url.path).lower().strip("/").split("/")
+        repo = None
+        if url.hostname == "github.com" and len(parts) >= 2 and parts[0] == "dassin-alan":
+            repo = parts[1]
+        elif url.hostname == "dassin-alan.github.io" and parts[0]:
+            repo = parts[0]
+        if repo and repo not in INDEX:
+            errors.append(f"{path.name}: project outside public catalog: {repo}")
         return
     dest = Path(os.path.abspath(path.parent / unquote(url.path)))
     if url.scheme or url.netloc or not dest.resolve().is_relative_to(ROOT) or not dest.is_file():
@@ -46,10 +55,8 @@ def check_pair(stem, projects):
         for project in sorted(projects):
             if OWNER + project not in targets:
                 errors.append(f"{path.name}: missing {project}")
-        if stem == "README":
-            for image in ("images/driving.png", "images/rooftops.png"):
-                if image not in targets:
-                    errors.append(f"{path.name}: missing {image}")
+        if stem == "README" and "images/driving.png" not in targets:
+            errors.append(f"{path.name}: missing images/driving.png")
 
     def normalize(items):
         return Counter(t.replace(".zh-CN.md", ".md") for t in items)
