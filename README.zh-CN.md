@@ -1,31 +1,47 @@
 # 你好，我是 Dass
 
-[English](README.md) · [精选项目](PROJECTS.zh-CN.md)
+[English](README.md) · [八个精选项目](PROJECTS.zh-CN.md) · [直接阅读作品集](https://dassin-alan.github.io/dass-portfolio/)
 
-我做浏览器里的 3D 世界，也研究程序出错后怎样恢复。你可以开车逛我的作品集，或者从一个迟到的任务回执开始，看看同名进程怎样误认别人的工作。
+我做 AI 开发工具，也做可以自由探索的三维世界。我喜欢追查那些一眼看不出来的故障。页面能操作，画布却一片空白。子任务已经跑完，结果却还在等人签收。
 
 ## 两个可以探索的世界
 
-| [开车逛作品集](https://dassin-alan.github.io/dass-portfolio/world.html) | [跟着橘猫走屋顶](https://dassin-alan.github.io/wutongli/index.html#tour) |
+| [开车逛 Dass Portfolio](https://dassin-alan.github.io/dass-portfolio/world.html) | [跟着橘猫逛梧桐里](https://dassin-alan.github.io/wutongli/index.html#tour) |
 | --- | --- |
-| [![山谷公路上的车](images/driving.png)](https://dassin-alan.github.io/dass-portfolio/world.html) | [![从猫的视角看街巷](images/rooftops.png)](https://dassin-alan.github.io/wutongli/index.html#tour) |
-| 进六栋建筑看看，或打开[阅读版](https://dassin-alan.github.io/dass-portfolio/) · [29 秒录屏](https://github.com/dassin-alan/dass-portfolio/releases/download/v11.0.0/drive.mp4) | 走过十个地点回到纸箱。按移动键随时接管。 |
-| [Dass Portfolio](https://github.com/dassin-alan/dass-portfolio) · [案例](https://github.com/dassin-alan/dass-portfolio/blob/v11.0.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/dass-portfolio/pull/1) · [CI](https://github.com/dassin-alan/dass-portfolio/actions/runs/52057223871) · [v11.0.0](https://github.com/dassin-alan/dass-portfolio/releases/tag/v11.0.0) | [梧桐里](https://github.com/dassin-alan/wutongli) · [案例](https://github.com/dassin-alan/wutongli/blob/v0.5.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/wutongli/pull/1) · [CI](https://github.com/dassin-alan/wutongli/actions/runs/52057879096) · [v0.5.0](https://github.com/dassin-alan/wutongli/releases/tag/v0.5.0) |
+| [![沿山谷公路驶向工作室](images/driving.png)](https://dassin-alan.github.io/dass-portfolio/world.html) | [![从橘猫的视角看梧桐里的街巷](images/rooftops.png)](https://dassin-alan.github.io/wutongli/index.html#tour) |
+| 停车后，走进六栋建筑看看。[源码](https://github.com/dassin-alan/dass-portfolio) | 屋顶导览途中，按移动键就能接管橘猫。[源码](https://github.com/dassin-alan/wutongli) |
+
+## AI 开发工具
+
+**[AgentDeck](https://github.com/dassin-alan/agentdeck)** · [试试离线回放](https://github.com/dassin-alan/agentdeck#try-it-offline)
+
+把测试从第 60 秒提前到第 10 秒，130 秒的工作就能在 80 秒内完成。再签收最后一份报告，看看哪个数字变了。这套非官方 T3 Code 扩展的演示使用合成任务，可以脱离宿主运行。
+
+**[AgentBench Studio](https://github.com/dassin-alan/agentbench-studio)** · [运行双项目示例](https://github.com/dassin-alan/agentbench-studio#使用内置示例)
+
+让两个本地前端跑同一组 Playwright 测试。其中一个详情按钮故意做坏了。沿着失败的断言，找到对应的浏览器日志和截图。
 
 ## 可靠性与评测
 
-**[Reliable Job Queue](https://github.com/dassin-alan/reliable-job-queue)** · [案例](https://github.com/dassin-alan/reliable-job-queue/blob/v0.2.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/reliable-job-queue/pull/1) · [CI](https://github.com/dassin-alan/reliable-job-queue/actions/runs/52057211524) · [v0.2.0](https://github.com/dassin-alan/reliable-job-queue/releases/tag/v0.2.0)
+**[Reliable Job Queue](https://github.com/dassin-alan/reliable-job-queue)** · [复现一次迟到的回执](https://github.com/dassin-alan/reliable-job-queue/blob/main/docs/engineering.md)
 
-进程重启后复用了同一个名字，旧回执还能完成新任务吗？用 SQLite 重现这个时序，查看按租约校验的修复和[重试开销](https://github.com/dassin-alan/reliable-job-queue/blob/v0.2.0/docs/benchmark.md)。
+新进程沿用了旧进程的名字。SQLite 还需要哪条信息，才能分清两次领取？
 
-**[Agent Workflow Evals](https://github.com/dassin-alan/agent-workflow-evals)** · [案例](https://github.com/dassin-alan/agent-workflow-evals/blob/v0.2.0/docs/engineering.md) · [PR](https://github.com/dassin-alan/agent-workflow-evals/pull/1) · [CI](https://github.com/dassin-alan/agent-workflow-evals/actions/runs/52057204890) · [v0.2.0](https://github.com/dassin-alan/agent-workflow-evals/releases/tag/v0.2.0)
+**[Agent Workflow Evals](https://github.com/dassin-alan/agent-workflow-evals)** · [比较两套策略](https://github.com/dassin-alan/agent-workflow-evals/blob/main/docs/engineering.md)
 
-在 45 个固定案例上，严格策略改变了 16 个判断，另有 2 个案例只改变规则顺序。可下载离线报告逐条核对。
+45 个合成场景里，16 项最终判定变化，另有 2 项规则顺序变化。逐条对照规则的严重程度，才能看见第 19 项差异。
 
 ## 工程笔记
 
-[画布还在，画面恢复了吗？](notes/render-recovery.md) · 如何用输入回放和像素采样检查 WebGL 恢复。
+- [画布还在，WebGL 还在绘制吗？](notes/render-recovery.md)
+- [两个进程用了同一个名字](notes/late-ack.md)
+- [130 秒的工作，为什么 80 秒就能完成？](notes/task-receipts.md)
+- [移动端截图能为桌面端断言作证吗？](notes/evidence.md)
 
-我在开发中使用 AI 辅助。队列项目基于已有工程基准，[来源与改动](https://github.com/dassin-alan/reliable-job-queue/blob/v0.2.0/PROVENANCE.md)可查。
+## 更多项目
 
-[查看全部七个精选项目](PROJECTS.zh-CN.md)，包括前端对比评测、科研复现和建模提交检查。
+[科研记录](https://github.com/dassin-alan/research-workflow) · [建模提交检查](https://github.com/dassin-alan/modeling-workflow-skills) · [排程实验](https://github.com/dassin-alan/chronoslab) · [查看完整精选目录](PROJECTS.zh-CN.md)
+
+## 开发与来源
+
+我在开发和测试中使用 AI 辅助。队列项目源自[工程基准](https://github.com/dassin-alan/reliable-job-queue/blob/main/PROVENANCE.md)。复用代码或素材前，请核对各项目的许可范围，包括[作品集第三方声明](https://github.com/dassin-alan/dass-portfolio/blob/main/THIRD_PARTY_NOTICES.md)和[梧桐里素材来源](https://github.com/dassin-alan/wutongli/blob/main/ASSET_LICENSES.md)。
