@@ -1,8 +1,8 @@
 # Hi, I’m Dass
 
-[简体中文](README.zh-CN.md) · [All eight projects](PROJECTS.md) · [Portfolio reader](https://dassin-alan.github.io/dass-portfolio/)
+[简体中文](README.zh-CN.md) · [All eleven projects](PROJECTS.md) · [Portfolio reader](https://dassin-alan.github.io/dass-portfolio/)
 
-I build AI developer tools and interactive 3D worlds. I like chasing bugs that leave everything *looking* fine. A canvas can go blank while the page still works. A worker can finish a task while its result is still waiting for someone to accept it.
+I build AI developer tools, research infrastructure and interactive 3D worlds. I want to know which evidence survives a change of worker, sample or scene.
 
 ## Walk into the portfolio
 
@@ -10,11 +10,23 @@ I build AI developer tools and interactive 3D worlds. I like chasing bugs that l
 
 [Drive through town](https://dassin-alan.github.io/dass-portfolio/world.html), park and explore six buildings on foot. [Dass Portfolio source](https://github.com/dassin-alan/dass-portfolio)
 
+## Six engineering investigations
+| Project | Question |
+| --- | --- |
+| [Paper Trace](https://github.com/dassin-alan/modeling-workflow-skills) | [Two documents agree on 80%. Where did the other 20 attempts go?](notes/paper-trace.md) |
+| [Evidence Guard](https://github.com/dassin-alan/research-workflow) | [The right measurement on the wrong specimen](notes/identity.md) |
+| [WorldCheck](https://github.com/dassin-alan/worldcheck) | [Can everyone walk under the new canopy?](notes/clearance.md) |
+| [Skill Lab](https://github.com/dassin-alan/skill-lab) | [A present skill can still fail to run](notes/skill-portability.md) |
+| [Creative Pipeline](https://github.com/dassin-alan/short-drama-workflow) | [The first twelve frames are fine](notes/last-frame.md) |
+| [Delivery Evidence Evals](https://github.com/dassin-alan/agent-workflow-evals) | [A perfect pass rate on one tenth of the task](notes/coverage.md) |
+
 ## AI developer tools
 
 **[AgentDeck](https://github.com/dassin-alan/agentdeck)** · [Try the offline replay](https://github.com/dassin-alan/agentdeck#try-it-offline)
 
 Move the tests from second 60 to second 10. The same 130 seconds of work now fit into 80 seconds. Accept the last report and watch which counter changes. This unofficial T3 Code demo uses synthetic tasks and runs independently of the app.
+
+[Replay a scheduler restart](https://github.com/dassin-alan/agentdeck/blob/main/docs/runtime.md) and see which attempt can still deliver.
 
 **[AgentFlow Studio](https://github.com/dassin-alan/agentflow-studio)** · [Open the workspace](https://dassin-alan.github.io/agentflow-studio/)
 
