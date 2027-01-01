@@ -1,8 +1,8 @@
-# 八个精选项目
+# 十一个精选项目
 
 [返回主页](README.zh-CN.md) · [English](PROJECTS.md)
 
-前两个作品可以在浏览器里直接体验，后六个项目提供本地示例。每一项都附上一个可以自己验证的工程问题。
+前两个作品可以在浏览器里直接体验，后九个项目提供本地示例。每一项都附上一个可以自己验证的工程问题。
 
 ## 交互体验
 
@@ -59,6 +59,20 @@
 核对论文结论、JSON 结果、CSV 表格和提交附件。用 Python 3.12 或更高版本[检查示例项目](https://github.com/dassin-alan/modeling-workflow-skills#quick-start)。
 
 [同一个指标出现两个值](https://github.com/dassin-alan/modeling-workflow-skills/blob/main/docs/engineering.md)，为什么重复行应当阻止提交检查通过？
+
+## 可复现实验
+
+### [WorldCheck](https://github.com/dassin-alan/worldcheck)
+
+[换了雨棚，谁还能走过去？](notes/clearance.md)
+
+### [Skill Lab](https://github.com/dassin-alan/skill-lab)
+
+[技能装好了，为什么仍然跑不起来？](notes/skill-portability.md)
+
+### [Creative Pipeline](https://github.com/dassin-alan/short-drama-workflow)
+
+[前 12 帧正常，片尾却已损坏](notes/last-frame.md)
 
 ---
 

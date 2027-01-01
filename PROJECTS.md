@@ -1,8 +1,8 @@
-# Eight projects to explore
+# Eleven projects to explore
 
 [Back to the profile](README.md) · [简体中文](PROJECTS.zh-CN.md)
 
-The first two run in a browser. The other six have local examples. Each entry points to a specific behavior you can check.
+The first two run in a browser. The other nine have local examples. Each entry points to a specific behavior you can check.
 
 ## Interactive projects
 
@@ -59,6 +59,20 @@ Keep a record of study inputs, decisions and reproducible runs. [Create a dispos
 Compare claims in a paper with JSON results, CSV rows and submission files. [Check the sample project](https://github.com/dassin-alan/modeling-workflow-skills#quick-start) with Python 3.12 or later.
 
 [Two values for one metric](https://github.com/dassin-alan/modeling-workflow-skills/blob/main/docs/engineering.md) explains why duplicate rows should stop a submission check.
+
+## Reproducible checks
+
+### [WorldCheck](https://github.com/dassin-alan/worldcheck)
+
+[Can everyone walk under the new canopy?](notes/clearance.md)
+
+### [Skill Lab](https://github.com/dassin-alan/skill-lab)
+
+[A present skill can still fail to run](notes/skill-portability.md)
+
+### [Creative Pipeline](https://github.com/dassin-alan/short-drama-workflow)
+
+[The first twelve frames are fine](notes/last-frame.md)
 
 ---
 

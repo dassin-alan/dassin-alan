@@ -1,8 +1,8 @@
 # 你好，我是 Dass
 
-[English](README.md) · [八个精选项目](PROJECTS.zh-CN.md) · [直接阅读作品集](https://dassin-alan.github.io/dass-portfolio/)
+[English](README.md) · [十一个精选项目](PROJECTS.zh-CN.md) · [直接阅读作品集](https://dassin-alan.github.io/dass-portfolio/)
 
-我做 AI 开发工具，也做可以自由探索的三维世界。我喜欢追查那些一眼看不出来的故障。页面能操作，画布却一片空白。子任务已经跑完，结果却还在等人签收。
+我做 AI 开发工具、科研基础设施和交互式三维世界。我关心一件事。换了执行者、样本或场景以后，原来的证据还能支持结论吗？
 
 ## 走进作品集
 
@@ -10,11 +10,23 @@
 
 [开车逛小镇](https://dassin-alan.github.io/dass-portfolio/world.html)，停好车就能走进六栋建筑。也可以看 [Dass Portfolio 源码](https://github.com/dassin-alan/dass-portfolio)。
 
+## 六个可复现的工程案例
+| 项目 | 问题 |
+| --- | --- |
+| [Paper Trace](https://github.com/dassin-alan/modeling-workflow-skills) | [论文和台账都写着 80%，另外 20 次尝试去哪了？](notes/paper-trace.md) |
+| [Evidence Guard](https://github.com/dassin-alan/research-workflow) | [数字正确，引用的却是另一批样本](notes/identity.md) |
+| [WorldCheck](https://github.com/dassin-alan/worldcheck) | [换了雨棚，谁还能走过去？](notes/clearance.md) |
+| [Skill Lab](https://github.com/dassin-alan/skill-lab) | [技能装好了，为什么仍然跑不起来？](notes/skill-portability.md) |
+| [Creative Pipeline](https://github.com/dassin-alan/short-drama-workflow) | [前 12 帧正常，片尾却已损坏](notes/last-frame.md) |
+| [Delivery Evidence Evals](https://github.com/dassin-alan/agent-workflow-evals) | [通过率 100%，为什么只得 10 分？](notes/coverage.md) |
+
 ## AI 开发工具
 
 **[AgentDeck](https://github.com/dassin-alan/agentdeck)** · [试试离线回放](https://github.com/dassin-alan/agentdeck#try-it-offline)
 
 把测试从第 60 秒提前到第 10 秒，130 秒的工作就能在 80 秒内完成。再签收最后一份报告，看看哪个数字变了。这套非官方 T3 Code 扩展的演示使用合成任务，可以脱离宿主运行。
+
+[回放一次调度器重启](https://github.com/dassin-alan/agentdeck/blob/main/docs/runtime.md)，检查过期尝试能否提交结果。
 
 **[AgentFlow Studio](https://github.com/dassin-alan/agentflow-studio)** · [打开工作台](https://dassin-alan.github.io/agentflow-studio/)
 

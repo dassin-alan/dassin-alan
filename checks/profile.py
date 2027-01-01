@@ -9,7 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 OWNER = "https://github.com/dassin-alan/"
 FEATURED = {"dass-portfolio", "agentflow-studio", "agentdeck", "chronoslab",
             "reliable-job-queue", "agent-workflow-evals"}
-INDEX = FEATURED | {"research-workflow", "modeling-workflow-skills"}
+FEATURED |= {"worldcheck", "skill-lab", "short-drama-workflow", "research-workflow",
+             "modeling-workflow-skills"}
+INDEX = FEATURED.copy()
 errors = []
 
 
