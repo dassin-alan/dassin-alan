@@ -1,8 +1,8 @@
-# 十一个精选项目
+# 十七个公开项目
 
 [返回主页](README.zh-CN.md) · [English](PROJECTS.md)
 
-前两个作品可以在浏览器里直接体验，后九个项目提供本地示例。每一项都附上一个可以自己验证的工程问题。
+这里收录个人主页之外的公开项目。每个仓库都给出了运行要求与可复核的示例。
 
 ## 交互体验
 
@@ -73,6 +73,39 @@
 ### [Creative Pipeline](https://github.com/dassin-alan/short-drama-workflow)
 
 [前 12 帧正常，片尾却已损坏](notes/last-frame.md)
+
+## 系统、执行与动画
+
+### [TxnForge](https://github.com/dassin-alan/txnforge)
+
+为并发历史寻找串行解释，逐条观察日志持久化边界。
+
+### [Local Agent Orchestrator](https://github.com/dassin-alan/local-agent-orchestrator)
+
+在本地工作目录中执行有边界的分析任务。
+
+### [RunForge](https://github.com/dassin-alan/runforge)
+
+区分可以重试的失败和结果未明的执行。
+
+### [Project Workflow Skills](https://github.com/dassin-alan/project-workflow-skills)
+
+核对构建和恢复记录是否指向同一份文件。
+
+### [Concurrent JSON Store](https://github.com/dassin-alan/concurrent-json-store)
+
+复现先读再写的更新丢失，再对照共享锁下的两次递增。
+
+### [2D Rig Production](https://github.com/dassin-alan/2d-rig-production)
+
+拖动时间轴查看信使的八段动作，核对脚底锁定与关节限位。
+
+## 更多工程手记
+
+- [消失的二十次尝试](notes/paper-trace.md)
+- [正确的读数，错误的样品](notes/identity.md)
+- [用移动端证据支撑桌面主张](notes/evidence.md)
+- [只覆盖一成的满分](notes/coverage.md)
 
 ---
 

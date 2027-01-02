@@ -27,3 +27,7 @@ The example uses invented times to demonstrate the arithmetic. It measures no pr
 把测试从第 60 秒提前到第 10 秒，三项任务的时长之和仍为 130 秒。把重叠时间只算一次，就有 80 秒至少有一项任务在运行。所有任务都暂停的空档不计入覆盖时长。
 
 再签收报告，计数从 2/3 变为 3/3，两种时长都不变。父任务是否确认收件，需要单独核对回执。演示采用合成时间，不能用来比较模型速度。
+
+[Delivery and acceptance](acceptance.md) also matter when a dependency is waiting.
+
+[下游等待签收](acceptance.md)展示了这个区别怎样影响派发。

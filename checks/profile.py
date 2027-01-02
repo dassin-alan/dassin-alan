@@ -7,11 +7,20 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 OWNER = "https://github.com/dassin-alan/"
-FEATURED = {"dass-portfolio", "agentflow-studio", "agentdeck", "chronoslab",
-            "reliable-job-queue", "agent-workflow-evals"}
-FEATURED |= {"worldcheck", "skill-lab", "short-drama-workflow", "research-workflow",
-             "modeling-workflow-skills"}
-INDEX = FEATURED.copy()
+FEATURED = {"agentdeck", "chronoslab", "dass-portfolio", "txnforge", "research-workflow", "worldcheck"}
+INDEX = FEATURED | {"agentflow-studio", "reliable-job-queue", "agent-workflow-evals",
+                    "modeling-workflow-skills", "skill-lab", "short-drama-workflow",
+                    "runforge", "2d-rig-production", "project-workflow-skills",
+                    "concurrent-json-store", "local-agent-orchestrator"}
+EXTERNAL_LINKS = {"github.com", "dassin-alan.github.io"}
+NOTES = {'notes/acceptance.md': 'agentdeck',
+ 'notes/capability.md': 'agentdeck',
+ 'notes/one-invariant.md': 'txnforge',
+ 'notes/passing-score.md': 'agent-workflow-evals',
+ 'notes/percent.md': 'modeling-workflow-skills',
+ 'notes/scheduler-restart.md': 'agentdeck',
+ 'notes/second-solver.md': 'chronoslab',
+ 'notes/underpass.md': 'worldcheck'}
 errors = []
 
 
@@ -31,6 +40,8 @@ def check_local(path, target):
             repo = parts[1]
         elif url.hostname == "dassin-alan.github.io" and parts[0]:
             repo = parts[0]
+        if url.hostname not in EXTERNAL_LINKS or not repo or url.netloc != url.hostname:
+            errors.append(f"{path.name}: unapproved external link {target}")
         if repo and repo not in INDEX:
             errors.append(f"{path.name}: project outside public catalog: {repo}")
         return
@@ -57,6 +68,12 @@ def check_pair(stem, projects):
         for project in sorted(projects):
             if OWNER + project not in targets:
                 errors.append(f"{path.name}: missing {project}")
+        roots = {urlsplit(t).path.split("/")[2] for t in targets
+                 if t.startswith(OWNER) and urlsplit(t).path.count("/") == 2}
+        if roots != projects:
+            errors.append(f"{path.name}: unexpected project selection")
+        if stem == "README" and {t for t in targets if t.startswith("notes/")} != set(NOTES):
+            errors.append(f"{path.name}: unexpected note selection")
         if stem == "README" and "images/driving.png" not in targets:
             errors.append(f"{path.name}: missing images/driving.png")
 
@@ -73,6 +90,10 @@ if __name__ == "__main__":
     for page in pages:
         for link in links(page):
             check_local(page, link)
+    for name, repo in NOTES.items():
+        page = ROOT / name
+        if not page.is_file() or OWNER + repo not in links(page):
+            errors.append(f"{name}: missing note source {repo}")
     check_pair("README", FEATURED)
     check_pair("PROJECTS", INDEX)
     if errors:

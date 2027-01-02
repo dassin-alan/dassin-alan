@@ -19,3 +19,7 @@ With FFmpeg and FFprobe installed, generate the fixtures locally. Compare covera
 ## 前 12 帧正常，片尾却已损坏
 
 两秒的几何测试片共 48 帧。截掉片尾后，开头半秒仍可读出 12 帧。用 FFmpeg 和 FFprobe 运行下面的例子，观察覆盖范围与成片验收标记。将 tail.mp4 换成 ok.mp4 后再对照全片结果。技术检查不评价剪辑和叙事。
+
+Run the container matrix with `python -m unittest discover -s tests -p test_export.py`. A shared demuxer name can describe MP4, MOV and 3GP. The audit also reads the primary brand.
+
+同一解复用器能识别多种容器。测试逐一核对主品牌与申报容器，并拦截音轨提前结束的样片。
