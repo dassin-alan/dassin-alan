@@ -19,3 +19,7 @@ Open dist/index.html after the tests and switch walkers under low-canopy. Compar
 ## 换了雨棚，谁还能走过去？
 
 把雨棚降到 1.90 米，1.35 米角色能通过，2.04 米角色会被挡住。运行后打开 dist/index.html，切换 low-canopy 与体型，再反向走一次。检查首次碰撞的位置和对象。场景变更后必须重跑，旧轨迹不能替新场景作证。盒状代理和中心支撑探针有适用边界。
+
+[Follow the road below a bridge](underpass.md) for the separate floor-selection test.
+
+[桥下通行](underpass.md)另行验证重叠楼层的选择。

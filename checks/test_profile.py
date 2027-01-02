@@ -41,3 +41,17 @@ class ProfileTest(unittest.TestCase):
         image = self.copy / "images/driving.png"
         image.rename(image.with_suffix(".old"))
         self.assertIn("driving.png", self.check(False))
+
+    def test_extra_project_on_both_profiles(self):
+        for name in ("README.md", "README.zh-CN.md"):
+            with (self.copy / name).open("a", encoding="utf8") as stream:
+                stream.write("\n[extra](https://github.com/dassin-alan/skill-lab)\n")
+        self.assertIn("unexpected project selection", self.check(False))
+
+    def test_note_must_cite_its_repository(self):
+        (self.copy / "notes/percent.md").write_text("No source", encoding="utf8")
+        self.assertIn("missing note source", self.check(False))
+
+    def test_unreviewed_host(self):
+        (self.copy / "notes/extra.md").write_text("[external](https://example.org/a)", encoding="utf8")
+        self.assertIn("unapproved external link", self.check(False))

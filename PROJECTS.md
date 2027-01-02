@@ -1,8 +1,8 @@
-# Eleven projects to explore
+# Seventeen projects to explore
 
 [Back to the profile](README.md) · [简体中文](PROJECTS.zh-CN.md)
 
-The first two run in a browser. The other nine have local examples. Each entry points to a specific behavior you can check.
+The catalog covers the public projects linked from this profile. Use the linked repository for requirements and evidence.
 
 ## Interactive projects
 
@@ -73,6 +73,39 @@ Compare claims in a paper with JSON results, CSV rows and submission files. [Che
 ### [Creative Pipeline](https://github.com/dassin-alan/short-drama-workflow)
 
 [The first twelve frames are fine](notes/last-frame.md)
+
+## Systems, execution and motion
+
+### [TxnForge](https://github.com/dassin-alan/txnforge)
+
+Find a serial witness for a concurrent history and inspect the durable log prefix.
+
+### [Local Agent Orchestrator](https://github.com/dassin-alan/local-agent-orchestrator)
+
+Run bounded analysis jobs in a local work directory.
+
+### [RunForge](https://github.com/dassin-alan/runforge)
+
+Distinguish a retryable failure from an attempt with an unknown outcome.
+
+### [Project Workflow Skills](https://github.com/dassin-alan/project-workflow-skills)
+
+Check that build and recovery records refer to the same artifact.
+
+### [Concurrent JSON Store](https://github.com/dassin-alan/concurrent-json-store)
+
+Recreate a lost update and compare two increments through a shared lock.
+
+### [2D Rig Production](https://github.com/dassin-alan/2d-rig-production)
+
+Scrub a courier’s eight motion clips and check planted feet and joint limits.
+
+## More engineering notes
+
+- [Where did twenty attempts go?](notes/paper-trace.md)
+- [The right reading, the wrong specimen](notes/identity.md)
+- [A desktop claim with mobile evidence](notes/evidence.md)
+- [A perfect rate on one tenth of the task](notes/coverage.md)
 
 ---
 
